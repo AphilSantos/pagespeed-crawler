@@ -1,0 +1,42 @@
+{
+  "name": "pagespeed-crawler",
+  "version": "1.0.0",
+  "description": "A powerful web application that crawls websites and analyzes their performance using Google's PageSpeed Insights API",
+  "main": "server.js",
+  "keywords": [
+    "pagespeed",
+    "performance",
+    "web-crawler",
+    "lighthouse",
+    "core-web-vitals",
+    "seo",
+    "website-analysis"
+  ],
+  "author": "Your Name <your.email@example.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/pagespeed-crawler.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/pagespeed-crawler/issues"
+  },
+  "homepage": "https://github.com/yourusername/pagespeed-crawler#readme",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "query-db": "node query-db.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0-rc.12",
+    "sqlite3": "^5.1.6",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
